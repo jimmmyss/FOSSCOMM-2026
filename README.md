@@ -105,16 +105,24 @@ Bad time to be here, everyone is slacking.
 
 ## License:
 
-[![CC BY-NC-ND 4.0](https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+## License:
+
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/) [![CC BY-NC-ND 4.0](https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 Copyright © 2026 The FOSSCOMM 2026 Team.
 
-This work is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may share it unchanged, for non-commercial purposes only, with credit in this form, including the link. See [LICENSE](LICENSE) for the full terms.
+The website, the WordPress theme in [THEME](THEME), is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share it and change it, for non-commercial purposes only, with credit, and share your changed version under the same license.
+
+The artwork and everything else, the visual identity, the photos and the documents, is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may share it unchanged, for non-commercial purposes only, with credit.
+
+Credit in this form, including the link, with the license of the part you use. See [LICENSE](LICENSE) for the full terms.
 
 ```
 FOSSCOMM 2026 by the FOSSCOMM 2026 Team
 https://github.com/jimmmyss/FOSSCOMM-2026
-Licensed under CC BY-NC-ND 4.0
+Licensed under CC BY-NC-SA 4.0   (the website)
+Licensed under CC BY-NC-ND 4.0   (everything else)
 ```
 
-Sponsor, partner and community logos, speaker photos and fonts belong to their respective owners and are not covered by this license.
+Sponsor, partner and community logos, speaker photos and fonts belong to their respective owners and are not covered by these licenses.
+
