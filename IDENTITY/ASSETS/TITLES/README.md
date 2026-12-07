@@ -1,0 +1,10 @@
+# TITLES
+
+<table>
+<tr><th colspan="3"><code>MADE-BY-THOSE-HUMANS</code></th></tr>
+<tr><td colspan="3" valign="top" align="center"><img src="MADE-BY-THOSE-HUMANS.svg" width="330" alt="MADE-BY-THOSE-HUMANS"><br><a href="MADE-BY-THOSE-HUMANS.svg"><code>.svg</code></a><br><br><img src="MADE-BY-THOSE-HUMANS-WHITE.svg" width="330" alt="MADE-BY-THOSE-HUMANS-WHITE"><br><a href="MADE-BY-THOSE-HUMANS-WHITE.svg"><code>-WHITE.svg</code></a></td></tr>
+<tr><th><code>CURATORS</code></th><th><code>SUPPORTERS</code></th><th><code>VOLUNTEERS</code></th></tr>
+<tr><td valign="top" align="center"><img src="CURATORS.svg" width="153" alt="CURATORS"><br><a href="CURATORS.svg"><code>.svg</code></a><br><br><img src="CURATORS-WHITE.svg" width="153" alt="CURATORS-WHITE"><br><a href="CURATORS-WHITE.svg"><code>-WHITE.svg</code></a></td><td valign="top" align="center"><img src="SUPPORTERS.svg" width="184" alt="SUPPORTERS"><br><a href="SUPPORTERS.svg"><code>.svg</code></a><br><br><img src="SUPPORTERS-WHITE.svg" width="184" alt="SUPPORTERS-WHITE"><br><a href="SUPPORTERS-WHITE.svg"><code>-WHITE.svg</code></a></td><td valign="top" align="center"><img src="VOLUNTEERS.svg" width="182" alt="VOLUNTEERS"><br><a href="VOLUNTEERS.svg"><code>.svg</code></a><br><br><img src="VOLUNTEERS-WHITE.svg" width="182" alt="VOLUNTEERS-WHITE"><br><a href="VOLUNTEERS-WHITE.svg"><code>-WHITE.svg</code></a></td></tr>
+<tr><th><code>SPONSORS</code></th><th colspan="2"><code>LICENSE</code></th></tr>
+<tr><td valign="top" align="center"><img src="SPONSORS.svg" width="156" alt="SPONSORS"><br><a href="SPONSORS.svg"><code>.svg</code></a><br><br><img src="SPONSORS-WHITE.svg" width="156" alt="SPONSORS-WHITE"><br><a href="SPONSORS-WHITE.svg"><code>-WHITE.svg</code></a></td><td colspan="2" valign="top" align="center"><img src="LICENSE.svg" width="122" alt="LICENSE"><br><a href="LICENSE.svg"><code>.svg</code></a><br><br><img src="LICENSE-WHITE.svg" width="122" alt="LICENSE-WHITE"><br><a href="LICENSE-WHITE.svg"><code>-WHITE.svg</code></a></td></tr>
+</table>

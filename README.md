@@ -1,23 +1,25 @@
-# <img src="IDENTITY/ASSETS/PIXEL-ART/SPRITE/SLEEP-STATIC.png" width="32" alt="Disappointed Sprite"> FOSSCOMM-2026
+# <img src="IDENTITY/ASSETS/PIXEL-ART/SPRITE/SLEEP-STATIC.png" width="32" alt="Disappointed Sprite"> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/HAND-DRAWN/LOGO-WHITE-SMALL-LINE.svg?v=cea59886"><img src="IDENTITY/ASSETS/HAND-DRAWN/LOGO-BLACK-SMALL-LINE.svg" width="359" alt="FOSSCOMM 2026"></picture>
 
 Bad time to be here, everyone is slacking.
 
-## Made by those humans:
+<h2 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/TITLES/MADE-BY-THOSE-HUMANS-WHITE.svg?v=25701fe7"><img src="IDENTITY/ASSETS/TITLES/MADE-BY-THOSE-HUMANS.svg" height="24" alt="Made by those humans"></picture></h2>
 
-### Curators:
-- [Dimitris Athanasopoulos](https://github.com/jimmmyss)
-- [Nikos Tsekos](https://github.com/nikostsekos)
-- [Nikolas Pissas](https://github.com/NikolasPissas)
-- [Thanasis Giannoulakis](https://github.com/Thanoulakis)
+<h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/TITLES/CURATORS-WHITE.svg?v=eb4e5433"><img src="IDENTITY/ASSETS/TITLES/CURATORS.svg" height="20" alt="Curators"></picture></h3>
 
-### Suporters:
+<p>
+<a href="https://www.linkedin.com/in/thanasis-giannoulakis-505643339/"><img src="IDENTITY/SITE/CURATORS/THANOS-GIANNOULAKIS.png" height="220" alt="Thanasis Giannoulakis" title="Thanasis Giannoulakis"></a><a href="https://www.linkedin.com/in/dimitrios-athanasospoulos/"><img src="IDENTITY/SITE/CURATORS/DIMITRIOS-ATHANASOPOULOS.png" height="220" alt="Dimitris Athanasopoulos" title="Dimitris Athanasopoulos"></a><a href="https://www.linkedin.com/in/nikos-tsekos-757b22250/"><img src="IDENTITY/SITE/CURATORS/NIKOS-TSEKOS.png" height="220" alt="Nikos Tsekos" title="Nikos Tsekos"></a><a href="https://www.linkedin.com/in/nikolas-pissas-40095928b/"><img src="IDENTITY/SITE/CURATORS/NIKOLAS-PISSAS.png" height="220" alt="Nikolas Pissas" title="Nikolas Pissas"></a>
+</p>
+
+<h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/TITLES/SUPPORTERS-WHITE.svg?v=9f08d9de"><img src="IDENTITY/ASSETS/TITLES/SUPPORTERS.svg" height="20" alt="Supporters"></picture></h3>
+
 - Angelos Chouvardas
 - Efstathios Iosifidis
 - Ioannis Vogiatzis
 - Patrick Fitzgerald
 - Theodoros Karounos
 
-### Volunteers:
+<h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/TITLES/VOLUNTEERS-WHITE.svg?v=3fb246d7"><img src="IDENTITY/ASSETS/TITLES/VOLUNTEERS.svg" height="20" alt="Volunteers"></picture></h3>
+
 - Anastasios Michailidis
 - Anastasis Koliopoulos
 - Andrei Rusu
@@ -42,7 +44,7 @@ Bad time to be here, everyone is slacking.
 - Xristos Ntounis
 - [Zoi Ertsou](https://www.linkedin.com/in/zoe-ertsou-877772382/)
 
-## Sponsors:
+<h2 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/TITLES/SPONSORS-WHITE.svg?v=16128f06"><img src="IDENTITY/ASSETS/TITLES/SPONSORS.svg" height="24" alt="Sponsors"></picture></h2>
 
 <div align="center">
 
@@ -103,24 +105,28 @@ Bad time to be here, everyone is slacking.
 
 </div>
 
-## License:
-
-[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/) [![CC BY-NC-ND 4.0](https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+<h2 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/TITLES/LICENSE-WHITE.svg?v=6017aa81"><img src="IDENTITY/ASSETS/TITLES/LICENSE.svg" height="24" alt="License"></picture></h2>
 
 Copyright © 2026 The FOSSCOMM 2026 Team.
 
-The website, the WordPress theme in [THEME](THEME), is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share it and change it, for non-commercial purposes only, with credit, and share your changed version under the same license.
+[![CC BY-NC-SA 4.0](https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-The artwork and everything else, the visual identity, the photos and the documents, is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may share it unchanged, for non-commercial purposes only, with credit.
-
-Credit in this form, including the link, with the license of the part you use. See [LICENSE](LICENSE) for the full terms.
+The website, the WordPress theme in [THEME](THEME), is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/). You may share it and change it, for non-commercial purposes only, with credit in this form, including the link, and share your changed version under the same license.
 
 ```
 FOSSCOMM 2026 by the FOSSCOMM 2026 Team
 https://github.com/jimmmyss/FOSSCOMM-2026
-Licensed under CC BY-NC-SA 4.0   (the website)
-Licensed under CC BY-NC-ND 4.0   (everything else)
+Licensed under CC BY-NC-SA 4.0
 ```
 
-Sponsor, partner and community logos, speaker photos and fonts belong to their respective owners and are not covered by these licenses.
+[![CC BY-NC-ND 4.0](https://licensebuttons.net/l/by-nc-nd/4.0/88x31.png)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
+The artwork and everything else, the visual identity, the photos and the documents, is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](https://creativecommons.org/licenses/by-nc-nd/4.0/). You may share it unchanged, for non-commercial purposes only, with credit in this form, including the link.
+
+```
+FOSSCOMM 2026 by the FOSSCOMM 2026 Team
+https://github.com/jimmmyss/FOSSCOMM-2026
+Licensed under CC BY-NC-ND 4.0
+```
+
+See [LICENSE](LICENSE) for the full terms. Sponsor, partner and community logos, speaker photos and fonts belong to their respective owners and are not covered by these licenses.
