@@ -129,3 +129,11 @@ Licensed under CC BY-NC-ND 4.0
 ```
 
 See [LICENSE](LICENSE) for the full terms. Sponsor, partner and community logos, speaker photos and fonts belong to their respective owners and are not covered by these licenses.
+
+## Ticketing and check-in system
+
+See [TICKETING-CHECKIN](TICKETING-CHECKIN/README.md) for the PHP/MySQL registration and attendee check-in application.
+
+## Contact
+
+[Angelos Chouvardas on LinkedIn](https://www.linkedin.com/in/achouvardas/)

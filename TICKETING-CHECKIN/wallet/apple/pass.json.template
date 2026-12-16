@@ -1,0 +1,165 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "pass.gr.fosscomm.2026.ticket",
+  "serialNumber": "FOSSCOMM2026-TICKET-CODE",
+  "teamIdentifier": "AYWZSSU8D4",
+  "organizationName": "FOSSCOMM 2026",
+  "description": "FOSSCOMM 2026 Event Pass — 19th Panhellenic FOSS Communities Meeting",
+  "logoText": "FOSSCOMM 26",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "backgroundColor": "rgb(0, 51, 255)",
+  "labelColor": "rgb(180, 210, 255)",
+  "groupingIdentifier": "fosscomm-2026",
+  "locations": [
+    {
+      "latitude": VENUE_LATITUDE,
+      "longitude": VENUE_LONGITUDE,
+      "relevantText": "FOSSCOMM 2026 — University of West Attica"
+    }
+  ],
+  "maxDistance": MAX_DISTANCE_METERS,
+  "relevantDate": "2026-10-31T09:00:00+02:00",
+  "relevantDates": [
+    {
+      "startDate": "2026-10-31T08:00:00+02:00",
+      "endDate": "2026-10-31T21:00:00+02:00"
+    },
+    {
+      "startDate": "2026-11-01T08:00:00+02:00",
+      "endDate": "2026-11-01T21:00:00+02:00"
+    }
+  ],
+  "expirationDate": "2026-11-02T00:00:00+02:00",
+  "semantics": {
+    "eventName": "FOSSCOMM 2026",
+    "eventType": "PKEventTypeConference",
+    "eventStartDate": "2026-10-31T09:00:00+02:00",
+    "eventEndDate": "2026-11-01T20:00:00+02:00",
+    "venueName": "University of West Attica (UniWA)",
+    "venueLocation": {
+      "latitude": VENUE_LATITUDE,
+      "longitude": VENUE_LONGITUDE
+    },
+    "venuePhoneNumber": "+302102209380"
+  },
+  "eventTicket": {
+    "headerFields": [
+      {
+        "key": "dates_header",
+        "label": "DATE",
+        "value": "Oct 31 – Nov 1"
+      }
+    ],
+    "secondaryFields": [
+      {
+        "key": "attendee",
+        "label": "ATTENDEE",
+        "value": "ATTENDEE_NAME"
+      },
+      {
+        "key": "venue_short",
+        "label": "VENUE",
+        "value": "UniWA, Egaleo"
+      }
+    ],
+    "auxiliaryFields": [
+      {
+        "key": "event_location",
+        "label": "CITY",
+        "value": "Athens, Greece"
+      },
+      {
+        "key": "website_front",
+        "label": "WEBSITE",
+        "value": "2026.fosscomm.gr"
+      }
+    ],
+    "backFields": [
+      {
+        "key": "guid",
+        "label": "TICKET CODE",
+        "value": "ATTENDEE_GUID"
+      },
+      {
+        "key": "ticket_type",
+        "label": "TICKET TYPE",
+        "value": "ATTENDEE_TICKET_TYPE"
+      },
+      {
+        "key": "start_time",
+        "label": "STARTS",
+        "value": "Saturday, October 31, 2026 at 09:00"
+      },
+      {
+        "key": "end_time",
+        "label": "ENDS",
+        "value": "Sunday, November 1, 2026 at 20:00"
+      },
+      {
+        "key": "venue",
+        "label": "VENUE",
+        "value": "University of West Attica (UniWA), Thivon 250, Egaleo 122 44, Athens, Greece",
+        "dataDetectorTypes": ["PKDataDetectorTypeAddress"]
+      },
+      {
+        "key": "maps",
+        "label": "MAP",
+        "value": "https://maps.google.com/?q=37.9787573,23.6710666",
+        "dataDetectorTypes": ["PKDataDetectorTypeLink"]
+      },
+      {
+        "key": "transit",
+        "label": "PUBLIC TRANSIT",
+        "value": "Metro Line 3 (Blue) to Egaleo, then bus 829 into campus. Walking from Egaleo station is about 20 minutes."
+      },
+      {
+        "key": "accessibility",
+        "label": "ACCESSIBILITY",
+        "value": "Venue is fully equipped for people with disabilities."
+      },
+      {
+        "key": "website",
+        "label": "OFFICIAL WEBSITE",
+        "value": "https://2026.fosscomm.gr",
+        "dataDetectorTypes": ["PKDataDetectorTypeLink"]
+      },
+      {
+        "key": "schedule",
+        "label": "SCHEDULE",
+        "value": "https://2026.fosscomm.gr/#schedule",
+        "dataDetectorTypes": ["PKDataDetectorTypeLink"]
+      },
+      {
+        "key": "coc",
+        "label": "CODE OF CONDUCT",
+        "value": "https://2026.fosscomm.gr/coc/",
+        "dataDetectorTypes": ["PKDataDetectorTypeLink"]
+      },
+      {
+        "key": "email",
+        "label": "CONTACT EMAIL",
+        "value": "info@fosscomm.gr",
+        "dataDetectorTypes": ["PKDataDetectorTypeLink"]
+      },
+      {
+        "key": "phone",
+        "label": "CONTACT PHONE",
+        "value": "+30 210 220 9380",
+        "dataDetectorTypes": ["PKDataDetectorTypePhoneNumber"]
+      },
+      {
+        "key": "info",
+        "label": "CHECK-IN NOTICE",
+        "value": "Present this QR code at the Registration Desk upon arrival and at Track Rooms (Main Venue, Room 1, Room 2, Room 0). Free as in beer. Code of conduct: https://2026.fosscomm.gr/coc/"
+      }
+    ]
+  },
+  "barcodes": [
+    {
+      "message": "ATTENDEE_GUID",
+      "format": "PKBarcodeFormatQR",
+      "messageEncoding": "iso-8859-1",
+      "altText": "ATTENDEE_GUID"
+    }
+  ]
+}

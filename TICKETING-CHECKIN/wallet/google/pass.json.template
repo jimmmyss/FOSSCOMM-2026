@@ -1,0 +1,177 @@
+{
+  "eventTicketClass": {
+    "id": "3388000000023154773.fosscomm2026_event_ticket",
+    "issuerName": "FOSSCOMM 2026",
+    "eventId": "fosscomm2026",
+    "countryCode": "GR",
+    "eventName": {
+      "defaultValue": {
+        "language": "en",
+        "value": "FOSSCOMM 2026"
+      }
+    },
+    "logo": {
+      "sourceUri": {
+      "uri": "https://registration.fosscomm.gr/assets/img/favicon-192x192.png"
+      },
+      "contentDescription": {
+        "defaultValue": {
+          "language": "en",
+          "value": "FOSSCOMM 2026 Logo"
+        }
+      }
+    },
+    "heroImage": {
+      "sourceUri": {
+      "uri": "https://registration.fosscomm.gr/assets/img/fosscomm-banner.png"
+      },
+      "contentDescription": {
+        "defaultValue": {
+          "language": "en",
+          "value": "FOSSCOMM 2026 Header Banner"
+        }
+      }
+    },
+    "venue": {
+      "name": {
+        "defaultValue": {
+          "language": "en",
+          "value": "University of West Attica (UniWA)"
+        }
+      },
+      "address": {
+        "defaultValue": {
+          "language": "en",
+          "value": "Thivon 250, Egaleo 122 44, Athens, Greece"
+        }
+      }
+    },
+    "dateTime": {
+      "doorsOpen": "2026-10-31T08:30:00+02:00",
+      "start": "2026-10-31T09:00:00+02:00",
+      "end": "2026-11-01T20:00:00+02:00"
+    },
+    "homepageUri": {
+      "uri": "https://2026.fosscomm.gr",
+      "description": "FOSSCOMM 2026 website"
+    },
+    "locations": [
+      {
+        "latitude": 37.9787573,
+        "longitude": 23.6710666
+      }
+    ],
+    "merchantLocations": [
+      {
+        "latitude": 37.9787573,
+        "longitude": 23.6710666
+      }
+    ],
+    "linksModuleData": {
+      "uris": [
+        {
+          "id": "website",
+          "uri": "https://2026.fosscomm.gr",
+          "description": "Event website"
+        },
+        {
+          "id": "schedule",
+          "uri": "https://2026.fosscomm.gr/#schedule",
+          "description": "Schedule"
+        },
+        {
+          "id": "maps",
+          "uri": "https://maps.google.com/?q=37.9787573,23.6710666",
+          "description": "Directions to UniWA"
+        },
+        {
+          "id": "email",
+          "uri": "mailto:info@fosscomm.gr",
+          "description": "Contact"
+        },
+        {
+          "id": "coc",
+          "uri": "https://2026.fosscomm.gr/coc/",
+          "description": "Code of Conduct"
+        }
+      ]
+    },
+    "textModulesData": [
+      {
+        "id": "about",
+        "header": "EVENT",
+        "body": "19th Panhellenic FOSS Communities Meeting — free as in beer."
+      },
+      {
+        "id": "dates",
+        "header": "WHEN",
+        "body": "Saturday 31 Oct 09:00 – Sunday 1 Nov 20:00, 2026"
+      },
+      {
+        "id": "tracks",
+        "header": "ROOMS",
+        "body": "Main Venue, Room 1, Room 2, Room 0 (Workshops)"
+      },
+      {
+        "id": "transit",
+        "header": "PUBLIC TRANSIT",
+        "body": "Metro Line 3 (Blue) to Egaleo, then bus 829 into campus. Walking from Egaleo station is about 20 minutes."
+      },
+      {
+        "id": "accessibility",
+        "header": "ACCESSIBILITY",
+        "body": "Venue is fully equipped for people with disabilities."
+      }
+    ],
+    "finePrint": {
+      "defaultValue": {
+        "language": "en",
+        "value": "Present this QR at the Registration Desk and at track rooms. Code of conduct: https://2026.fosscomm.gr/coc/"
+      }
+    },
+    "hexBackgroundColor": "#0033FF",
+    "reviewStatus": "UNDER_REVIEW"
+  },
+  "eventTicketObject": {
+    "id": "3388000000023154773.attendee_ATTENDEE_GUID",
+    "classId": "3388000000023154773.fosscomm2026_event_ticket",
+    "state": "ACTIVE",
+    "ticketHolderName": "ATTENDEE_NAME",
+    "ticketNumber": "ATTENDEE_GUID",
+    "ticketType": {
+      "defaultValue": {
+        "language": "en",
+        "value": "Attendee Pass"
+      }
+    },
+    "barcode": {
+      "type": "QR_CODE",
+      "value": "ATTENDEE_GUID",
+      "alternateText": "ATTENDEE_GUID"
+    },
+    "validTimeInterval": {
+      "start": {
+        "date": "2026-10-31T08:00:00+02:00"
+      },
+      "end": {
+        "date": "2026-11-02T00:00:00+02:00"
+      }
+    },
+    "groupingInfo": {
+      "groupingId": "fosscomm-2026"
+    },
+    "locations": [
+      {
+        "latitude": 37.9787573,
+        "longitude": 23.6710666
+      }
+    ],
+    "textModulesData": [
+      {
+        "id": "checkin",
+        "header": "CHECK-IN",
+        "body": "Show this QR at registration and when entering track rooms."
+      }
+    ]
+  }
+}
