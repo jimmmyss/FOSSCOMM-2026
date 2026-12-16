@@ -11,7 +11,7 @@
 
 <h3 align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jimmmyss/FOSSCOMM-2026/main/IDENTITY/ASSETS/TITLES/SUPPORTERS-WHITE.svg?v=9f08d9de"><img src="IDENTITY/ASSETS/TITLES/SUPPORTERS.svg" height="20" alt="Supporters"></picture></h3>
 
-- Angelos Chouvardas
+- [Angelos Chouvardas](https://www.linkedin.com/in/achouvardas/)
 - Efstathios Iosifidis
 - Ioannis Vogiatzis
 - Patrick Fitzgerald

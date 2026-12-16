@@ -1,0 +1,62 @@
+# Local application configuration and credentials
+config.php
+config.local.php
+.env
+.env.*
+!.env.example
+*.local.php
+
+# Database exports, backups, and runtime files
+*.sql.gz
+*.dump
+*.bak
+*.backup
+*.log
+error_log
+
+# Private keys and certificates (including unexpected locations)
+*.key
+*.p12
+*.pfx
+*.pem
+*.csr
+*.cer
+*.crt
+*.der
+service_account*.json
+*service-account*.json
+*credentials*.json
+google-services*.json
+secrets/
+private/
+
+# Apple Wallet signing materials
+passcertificate.pem
+passkey.key
+pass.cer
+pass.csr
+wallet/apple/*.p12
+wallet/apple/*.pem
+
+# Google Wallet service-account credentials
+wallet/google/service_account.json
+
+# Local data and generated/runtime artifacts
+*.csv
+*.tsv
+*.sqlite
+*.sqlite3
+tmp/
+temp/
+cache/
+coverage/
+
+# macOS and editor/OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# PHP dependencies and local/editor files
+vendor/
+.idea/
+.vscode/
