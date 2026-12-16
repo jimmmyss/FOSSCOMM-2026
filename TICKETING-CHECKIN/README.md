@@ -20,7 +20,3 @@ Follow [SETUP.md](SETUP.md) before running the application. The SQL schema delib
 ## Security / publishing
 
 All credentials must be supplied through the deployment environment or a private local configuration file. If credentials were ever committed or shared, revoke/rotate them; removing them from the current checkout does not erase Git history. Before making a repository public, review the complete history and remove sensitive data from history if needed.
-
-## License and contributions
-
-No license has been selected for this repository. Until a `LICENSE` file is added by the copyright holder, all rights are reserved; do not assume the code is open source merely because it is hosted on GitHub. Contributions should be submitted as pull requests and must not include secrets, attendee data, production exports, or private Wallet material.
